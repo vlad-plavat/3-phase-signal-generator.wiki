@@ -1,1 +1,1 @@
-Welcome to the 3-phase-signal-generator wiki!
+Welcome to the 3-phase-signal-generator wiki page!
